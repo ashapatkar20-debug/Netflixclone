@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Netflix - Movie Details</title>
+    <link rel="stylesheet" href="details.css">
+    <a href="login.html">Home</a>
+    <a href="net.html">Sign In</a>
+</head>
+<body>
+
+    <div class="banner">
+        <div class="overlay">
+
+            <nav class="navbar">
+                <h2 class="logo">NETFLIX</h2>
+                <a href="net.html" class="home-btn">Home</a>
+            </nav>
+
+            <div class="content">
+                <h1>Stranger Things</h1>
+
+                <p class="info">
+                    ⭐ 8.7/10 | 2016 | Sci-Fi | Drama
+                </p>
+
+                <p class="description">
+                    When a young boy vanishes, a small town uncovers a mystery
+                    involving secret experiments, terrifying supernatural forces,
+                    and one strange little girl.
+                </p>
+                <h1>asha</h1>
+
+                <div class="buttons">
+                    <button class="play-btn" onclick="playMovie()">
+                        ▶ Play Now
+                    </button>
+
+                    <button class="list-btn" onclick="addToList()">
+                        + My List
+                    </button>
+                </div>
+
+                <p id="message"></p>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="details.js"></script>
+
+</body>
+</html>

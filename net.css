@@ -1,0 +1,126 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial;
+}
+
+body{
+    background:#101010;
+    color:white;
+}
+
+/* HERO SECTION */
+.background{
+    height:100vh;
+    background-image:url("https://images.unsplash.com/photo-1637363990764-de84fd247b7d?w=1200");
+    background-size:cover;
+    background-position:center;
+}
+
+.overlay{
+    height:100vh;
+    background:rgba(0,0,0,0.7);
+}
+
+/* NAVBAR */
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 80px;
+}
+
+.logo img{
+    width:150px;
+}
+
+.nav-buttons{
+    display:flex;
+    gap:10px;
+}
+
+.nav-buttons select{
+    background:transparent;
+    color:white;
+    border:1px solid gray;
+    padding:6px 10px;
+}
+
+.signin-btn{
+    background:#e50914;
+    color:white;
+    border:none;
+    padding:8px 15px;
+    cursor:pointer;
+}
+
+/* CONTENT */
+.content{
+    text-align:center;
+    margin-top:180px;
+}
+
+.content h1{
+    font-size:55px;
+    font-weight:900;
+}
+
+.content h3{
+    margin-top:15px;
+    font-size:22px;
+}
+
+.content p{
+    margin-top:20px;
+    font-size:18px;
+}
+
+.email-box{
+    margin-top:25px;
+    display:flex;
+    justify-content:center;
+    gap:10px;
+}
+
+.email-box input{
+    width:350px;
+    padding:15px;
+}
+
+.email-box button{
+    background:#e50914;
+    color:white;
+    border:none;
+    padding:15px 25px;
+    font-size:18px;
+    cursor:pointer;
+}
+
+/* SECTION TITLE */
+.section-title{
+    margin:30px 80px 10px;
+    font-size:26px;
+}
+
+/* MOVIES ROW */
+.item{
+    display:flex;
+    gap:15px;
+    padding:20px 80px;
+    overflow-x:auto;
+}
+
+/* MOVIE IMAGES */
+.item{
+    display:flex;
+    justify-content:space-between;
+    gap:20px;
+    padding:20px 80px;
+}
+
+.item div{
+    flex:1;
+    display:flex;
+    justify-content:center;
+}
